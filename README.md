@@ -27,10 +27,12 @@ The classes are fairly balanced, so accuracy is a reasonable starting metric.
 
 ## Results
 
-| Dataset  | Accuracy |
-|----------|----------|
-| Training | 84.3%    |
-| Test     | 69.0%    |
+The data was split 80% for training and 20% for testing.
+
+| Dataset  | Accuracy               | Rounded |
+|----------|------------------------|---------|
+| Training | 0.8433734939759037     | 84.3%   |
+| Test     | 0.6904761904761905     | 69.0%   |
 
 The gap between training and test accuracy suggests the model overfits somewhat, which is expected with such a small dataset (208 samples against 60 features). See [Possible Improvements](#possible-improvements).
 
